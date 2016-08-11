@@ -8,6 +8,7 @@ This is where you will find the necessary information on the following programs 
 
 ### Purpose
 Create a simple GUI to allow users to easily make a demon2k input
+![](https://github.com/jankangle/Python/blob/master/Programs/deMon2kGUI/demon2k%20input.jpg)
 
 ### Required Information
 * Must not leave any entries blank
